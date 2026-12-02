@@ -37,7 +37,7 @@ kurbo = { version = "0.13", features = ["serde"] }
 usvg = { version = "0.50", default-features = false }
 dxf = "0.6"
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
-base64 = "0.22"
+base64 = "0.23"
 
 [workspace.lints.rust]
 unsafe_code = "deny"
