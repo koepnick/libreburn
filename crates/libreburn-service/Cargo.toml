@@ -27,7 +27,7 @@ tracing.workspace = true
 tracing-subscriber.workspace = true
 
 [dev-dependencies]
-tokio-tungstenite = "0.28"
+tokio-tungstenite = "0.29"
 futures-util = { version = "0.3", default-features = false }
 tower = { version = "0.5", features = ["util"] }
 http-body-util = "0.1"
