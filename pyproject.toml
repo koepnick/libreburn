@@ -22,7 +22,7 @@ dev = [
     "libreburn[repl]",
     "libreburn-desktop[console]",
     "pytest>=8",
-    "ruff>=0.8",
+    "ruff>=0.17.7",
     "pyright>=1.1.390",
     "pre-commit>=4",
 ]
